@@ -4,6 +4,10 @@ Projeto de front-end desenvolvido por Claudiney (System Call).
 
 Interface com formulário de acesso, painel translúcido (glassmorphism) e fundo urbano.
 
+## Visualização do projeto
+
+![Acesso ao Sistema — captura de tela da interface](captura-de-tela.webp)
+
 ## Recursos
 
 - E-mail, senha, opção lembrar de mim e links de recuperação/cadastro.
