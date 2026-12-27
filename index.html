@@ -1,0 +1,56 @@
+<!-- Tela de Acesso -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso ao Sistema</title>
+
+    <link rel="stylesheet" href="tela_css.css">
+</head>
+<body>
+    <div class="container">
+        <form class="login-form" autocomplete="off">
+            <h2>Acesse o Sistema</h2>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email"  placeholder="Digite seu e-mail" autocomplete="off">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Senha:</label>
+                <input type="password" id="password"  placeholder="Digite sua senha">
+            </div>
+
+            <div class="recall-forget">
+                <label>
+                    <input type="checkbox">
+                    Lembre de mim
+                </label>
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+
+            <button type="button" id="demo-enter">Entrar</button>
+
+            <div class="signup-link">
+                Não tem uma conta? <a href="#">Registrar</a>
+            </div>
+        <p class="demo-notice" role="status" id="demo-notice">Demonstração de interface. Não informe dados reais.</p>
+        </form>
+    </div>
+    <footer style="text-align: center;">
+    <p style="color: white;">
+        Desenvolvido por DarkCom
+    </p>
+</footer>
+    <script>
+        const form = document.querySelector("form");
+        const notice = document.getElementById("demo-notice");
+        form.addEventListener("submit", (event) => event.preventDefault());
+        document.getElementById("demo-enter").addEventListener("click", () => {
+            form.reset();
+            notice.textContent = "Interface demonstrativa, sem autenticação ou envio de dados.";
+        });
+    </script>
+</body>
+</html>
